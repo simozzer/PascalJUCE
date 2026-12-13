@@ -336,4 +336,4 @@ build/linux-x64/bin/JuceConsoleDemo --seconds 5 --midi
   names (`-NSSystem;Winapi`), because the units use `SysUtils`, `Types` and
   `Math` unqualified; IDE projects have them by default.
 
-An ALG SOFTWARE® project.
+ALG SOFTWARE® is a registered trademark of Simon Moscrop.
