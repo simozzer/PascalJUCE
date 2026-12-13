@@ -335,3 +335,5 @@ build/linux-x64/bin/JuceConsoleDemo --seconds 5 --midi
   with Free Pascal in Delphi mode so far. Command-line `dcc64` builds need the unit scope
   names (`-NSSystem;Winapi`), because the units use `SysUtils`, `Types` and
   `Math` unqualified; IDE projects have them by default.
+
+An ALG SOFTWARE® project.
